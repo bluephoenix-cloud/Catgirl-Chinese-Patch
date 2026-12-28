@@ -1,10 +1,13 @@
 # 《Catgirl》简体中文补丁 V1.00
+《猫娘大冒险(Catgirl)》的非官方简体中文补丁。
 
+## 下载与适配
 **[下载 Windows 补丁（ZIP）](https://github.com/bluephoenix-cloud/Catgirl-Chinese-Patch/releases/download/V1.00/Catgirl-zhCN-V1.00-Windows.zip)** · [SHA-256 校验文件](https://github.com/bluephoenix-cloud/Catgirl-Chinese-Patch/releases/download/V1.00/Catgirl-zhCN-V1.00-Windows.zip.sha256) · [Steam 商店](https://store.steampowered.com/app/3569430/)
 
 适用于 Steam Windows 64 位版《Catgirl》（App ID 3569430，Build 18615678）。
 
-汉化内容包括剧情对白、选项、角色名、菜单、战斗界面、部分插图文字及短片字幕。补丁已通过实机测试，实机截图展示了剧情对话、战斗格挡和地图探索。安装、升级与恢复已在独立副本上验证。
+## 汉化范围与验证
+游戏使用GPT 6.3 Astra进行翻译和润色，本人已对游戏进行了人工校对和实机测试，汉化内容包括剧情对白、选项、角色名、菜单、战斗界面、部分插图文字及短片字幕。
 
 ## 安装与恢复
 
